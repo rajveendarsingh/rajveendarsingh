@@ -74,10 +74,10 @@
 | **Insider Threat DFIR Case Study** | Simulated insider threat investigation using disk imaging, hashing, and timeline analysis | Autopsy, Sleuth Kit, FTK Imager |
 | **TCP Port Scanner** | Lightweight scanner to identify open ports on a target host | Python |
 | **Password Manager** | Local password manager with encrypted storage | Python |
+| **Network Traffic Analyzer** | Tool that monitor traffic , filter it and make CSV file for it | Networking |
 
-*(Update these rows with your actual repo links once you upload the projects)*
 
----
+
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=rajveendarsingh&style=flat-square&color=2AA9E0" alt="profile views" />
