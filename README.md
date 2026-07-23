@@ -71,7 +71,7 @@
 
 | Project | Description | Tech |
 |---|---|---|
-| **Insider Threat DFIR Case Study** | Simulated insider threat investigation using disk imaging, hashing, and timeline analysis | Autopsy, Sleuth Kit, FTK Imager |
+| **Insider Threat DFIR Case Study** | Simulated insider threat investigations using disk imaging, hashing, and timeline analysis | Autopsy, Sleuth Kit, FTK Imager |
 | **TCP Port Scanner** | Lightweight scanner to identify open ports on a target host | Python |
 | **Password Manager** | Local password manager with encrypted storage | Python |
 | **Network Traffic Analyzer** | Tool that monitor traffic , filter it and make CSV file for it | Networking |
