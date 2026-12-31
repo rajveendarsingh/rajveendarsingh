@@ -2,7 +2,7 @@
 
 # Hi, I'm Rajveendar Singh
 
-**BS Computer Science (Cybersecurity) | SOC Analyst & Blue Team Focus | SIEM & Log Analysis**
+**BS Computer Science Undergrad || Learning, building & exploring security.**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-LINKEDIN)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rajvendaarsingh@gmail.com)
@@ -16,7 +16,6 @@
 - 🎓 **4th-year B.S. Computer Science (Cybersecurity)** student at **DHA Suffa University**
 - 🛡️ Focused on **Tier 1 SOC Operations**, **SIEM monitoring**, **log analysis**, and **detection engineering**
 - 🧪 Practicing hands-on labs on **TryHackMe** (Junior Security Analyst & Jr Penetration Tester paths)
-- 💻 Building security automation scripts in **Python** and running home-lab monitoring with **Wazuh**
 
 ---
 
@@ -35,8 +34,8 @@
 | **SOC & SIEM** | Wazuh, Splunk, Log Analysis, Alert Triage |
 | **Networking & OS** | TCP/IP, Cisco Packet Tracer, Linux (Ubuntu, Kali), Windows |
 | **Web & Testing** | Burp Suite, sqlmap, TryHackMe Labs |
-| **Forensics** | Autopsy, FTK Imager, The Sleuth Kit (TSK), Guymager |
-| **Development** | Python, C++, Git, VS Code |
+| **Forensics** | Autopsy, FTK Imager, The Sleuth Kit (TSK)
+| **Development** | C, C++, Git, VS Code |
 
 ---
 
